@@ -1,0 +1,13 @@
+# Built binaries & local artifacts
+*.dll
+*.exe
+*.obj
+*.o
+*.pdb
+*.lib
+*.exp
+*.log
+*.zip
+*.bak
+*.tmp
+_WinKeyIMEFix.info

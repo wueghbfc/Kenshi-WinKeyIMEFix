@@ -1,0 +1,5 @@
+LIBRARY WinKeyIMEFix
+EXPORTS
+    dllStartPlugin
+    dllStopPlugin
+    ?startPlugin@@YAXXZ = re_kenshi_start_plugin
